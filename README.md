@@ -106,7 +106,7 @@ ERP work demands more than code — it trains you to map end-to-end business pro
 ---
 
 
-<sub>🤖 Auto-updated: 2026-12-10 11:49 UTC</sub>
+<sub>🤖 Auto-updated: 2026-12-11 12:33 UTC</sub>
 <!-- PROJECTS_END -->
 
 
